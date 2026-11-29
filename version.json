@@ -1,14 +1,14 @@
 {
   "product": "Nexora",
   "packageName": "tv.nexora.launcher",
-  "versionName": "1.7.4",
-  "versionCode": 102,
+  "versionName": "1.7.5",
+  "versionCode": 103,
   "minAndroidSdk": 26,
   "apkFileName": "app-release.apk",
-  "apkUrl": "https://github.com/saulramirez093-nexora/Nexora-Releases/releases/download/v1.7.4/app-release.apk",
-  "sha256": "41729a9e31b8351d2611497cadb5db214f047b1d9c56c7db21728dfd8faf988b",
+  "apkUrl": "https://github.com/saulramirez093-nexora/Nexora-Releases/releases/download/v1.7.5/app-release.apk",
+  "sha256": "67cf53f90581fa73099465f3aa256c495e55fbd67977debb468b570a139f35f1",
   "signingCertificateSha256": "76e7bfae79b0f6642fef79bfeae0857226b437dcb9a3155dfe7e7c2cd7e3e5d8",
   "changelog": [
-    "Nueva versión estable de Nexora TV 1.7.4 (código 102)."
+    "Nueva versión estable de Nexora TV 1.7.5 (código 103)."
   ]
 }
